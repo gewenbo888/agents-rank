@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "AI Agents · Ranked AI代理排行" }],
     title: "AI Programming Agents · Ranked",
     description: "36 coding agents ranked on quality, autonomy, and overall score. Claude Code, Cursor, Devin and 33 more.",
     url: "https://agents.psyverse.fun/",
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "AI Programming Agents · Ranked",
     description: "36 coding agents ranked — Claude Code, Cursor, Devin, Windsurf, Aider and more.",
