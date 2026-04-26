@@ -19,11 +19,11 @@ function getRankMedal(rank: number) {
 type Region = "all" | "mainland" | "us" | "other";
 type Tab = "rankings" | "provinces";
 
-function matchRegion(country: string, region: Region): boolean {
+function matchRegion(native_province_en: string, region: Region): boolean {
   if (region === "all") return true;
-  if (region === "mainland") return country === "🇨🇳";
-  if (region === "us") return country === "🇺🇸";
-  return country !== "🇨🇳" && country !== "🇺🇸";
+  if (region === "mainland") return native_province_en === "CLI Agent";
+  if (region === "us") return native_province_en === "IDE Extension";
+  return native_province_en !== "CLI Agent" && native_province_en !== "IDE Extension";
 }
 
 export default function Home() {
@@ -49,7 +49,7 @@ export default function Home() {
         r.field_en.toLowerCase().includes(q) ||
         r.native_province_en.toLowerCase().includes(q) ||
         r.native_province_zh.includes(q);
-      return matchSearch && matchRegion(r.country, region);
+      return matchSearch && matchRegion(r.native_province_en, region);
     });
   }, [sortKey, search, region]);
 
