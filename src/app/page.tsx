@@ -399,8 +399,8 @@ export default function Home() {
           </h2>
           <p className="text-sm opacity-80 max-w-3xl mb-4 leading-relaxed">
             {lang === "zh"
-              ? "经过 29 天实测 85 款在线工具，所以第 1 步是把收银台收归自有：85 个 MCP/x402 接口与 83 套自托管源码包（$59 对比 $1,777，立省 $1,718）加《现实主权》数字版（¥99 / $29），利润 100% 归你。"
-              : "After 29 days testing 85 live x402 APIs, however, step 1 is owning checkout: 83 self-hosted kits ($59 vs $1,777, save $1,718) + 180k-word Reality Sovereignty OS ($29), 0% platform cut."}
+              ? "经过 29 天实测 87 款在线工具，所以第 1 步是把收银台收归自有：87 个 MCP/x402 接口与 85 套自托管源码包（$59 对比 $1,815，立省 $1,756）加《现实主权》数字版（¥99 / $29），利润 100% 归你。"
+              : "After 29 days testing 87 live x402 APIs, however, step 1 is owning checkout: 85 self-hosted kits ($59 vs $1,815, save $1,756) + 180k-word Reality Sovereignty OS ($29), 0% platform cut."}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
             <a href="https://psyverse.fun/pay?sku=master&src=agents-rank" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
@@ -408,16 +408,16 @@ export default function Home() {
               <div className="text-sm font-semibold mt-1">{lang === "zh" ? "《现实主权》数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
             </a>
             <a href="https://psyverse.fun/pay?sku=sovereign-ai&src=agents-rank#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "源码合辑 · $59 对比 $1,777" : "PRODUCTION BUNDLE · $59 VS $1,777"}</div>
-              <div className="text-sm font-semibold mt-1">{lang === "zh" ? "85 款 AI 接口与 83 件套源码 →" : "85 Live x402 APIs & 83 Kits →"}</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "源码合辑 · $59 对比 $1,815" : "PRODUCTION BUNDLE · $59 VS $1,815"}</div>
+              <div className="text-sm font-semibold mt-1">{lang === "zh" ? "87 款 AI 接口与 85 件套源码 →" : "87 Live x402 APIs & 85 Kits →"}</div>
             </a>
             <a href="https://ai-for-money.psyverse.fun/?src=agents-rank" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "变现指南 · 85 套实测方案" : "REVENUE PLAYBOOKS · 85 STACKS"}</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "变现指南 · 87 套实测方案" : "REVENUE PLAYBOOKS · 87 STACKS"}</div>
               <div className="text-sm font-semibold mt-1">{lang === "zh" ? "AI 搞钱实测方案库 →" : "AI for Money Cashflow Lab →"}</div>
             </a>
           </div>
           <div className="font-mono text-xs opacity-75 flex flex-wrap gap-4">
-            <a href="https://sovereign-ai.psyverse.fun/?src=agents-rank" target="_blank" rel="noopener noreferrer" className="underline">{lang === "zh" ? "Sovereign AI 85 工具总站 ↗" : "Sovereign AI 85 Tools Hub ↗"}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=agents-rank" target="_blank" rel="noopener noreferrer" className="underline">{lang === "zh" ? "Sovereign AI 87 工具总站 ↗" : "Sovereign AI 87 Tools Hub ↗"}</a>
             <span>
               {lang === "zh" ? "0% 抽成直付通道（微信 · 支付宝 · PayPal · Base USDC / gewenbo.eth）：" : "Direct 0%-cut settlement (Base USDC · Arbitrum · Polygon · Alipay · WeChat · PayPal): "}
               <a href="https://psyverse.fun/payment?src=agents-rank" target="_blank" rel="noopener noreferrer" className="underline">psyverse.fun/payment</a>
